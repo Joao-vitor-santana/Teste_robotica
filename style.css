@@ -1,0 +1,144 @@
+/* Global */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ABE2, #5563DE);
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+  
+  /* Container principal */
+  .container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Headings */
+  h1, h2, h3 {
+    text-align: center;
+    color: #444;
+  }
+  
+  /* Formulários */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  label {
+    font-weight: bold;
+  }
+  
+  input[type="text"] {
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  /* Botões */
+  button {
+    background-color: #5563DE;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+    margin: 20px auto;
+    display: block;
+  }
+  
+  button:hover {
+    background-color: #3f4bb3;
+  }
+  
+  /* Container de Questões */
+  #questionsContainer {
+    max-height: none; /* Removendo qualquer limite de altura */
+    overflow: visible; /* Permitindo que todo o conteúdo seja exibido */
+  }
+  
+  
+  /* Bloco de Questão */
+  .question {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  
+  /* Alternativas */
+  .option {
+    display: block;
+    margin-bottom: 10px;
+    padding: 5px;
+    cursor: pointer;
+  }
+  
+  .option input[type="radio"] {
+    margin-right: 10px;
+  }
+  
+  /* Letras das alternativas */
+  .letter {
+    font-weight: bold;
+    margin-right: 5px;
+  }
+  
+  /* Bloco de resultado de cada questão */
+  .result-question {
+    background-color: #fdfdfd;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  
+  /* Lista de alternativas no resultado */
+  .result-question ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .result-question li {
+    margin-bottom: 5px;
+    padding: 5px;
+    border-radius: 5px;
+  }
+  
+  /* Destaques para alternativas corretas */
+  .correct {
+    border: 2px solid #4CAF50;
+    background: #e8f5e9;
+  }
+  
+  /* Destaques para alternativas erradas */
+  .wrong {
+    border: 2px solid #F44336;
+    background: #ffebee;
+  }
+  
+  /* Destaque para a resposta selecionada correta */
+  .selected {
+    font-weight: bold;
+  }
+  
+  /* Ajustes responsivos */
+  @media (max-width: 600px) {
+    .container {
+      padding: 20px;
+    }
+    button {
+      font-size: 16px;
+    }
+  }
+  

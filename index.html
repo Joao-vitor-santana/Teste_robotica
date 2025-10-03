@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <meta charset="UTF-8">
+  <title>teste - Club/Eletiva RobMaker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Bem-vindo ao Teste Club/Eletiva RobMaker</h1>
+    <form id="userForm">
+      <label for="name">Nome Completo:</label>
+      <input type="text" id="name" required>
+
+      <label for="serie">Série:</label>
+      <input type="text" id="serie" required>
+
+      <label for="classe">Classe:</label>
+      <input type="text" id="classe" required>
+      
+      <button type="submit">Iniciar Prova</button>
+    </form>
+  </div>
+  <script>
+    document.getElementById('userForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const serie = document.getElementById('serie').value;
+      const classe = document.getElementById('classe').value;
+      
+      // Lógica automatizada: se série for "1" e classe for "C" (ou "c"), então define Eletiva, senão Clube.
+      let participacao;
+      if (serie.trim() === "1" && classe.trim().toLowerCase() === "c") {
+        participacao = "Eletiva";
+      } else {
+        participacao = "Clube";
+      }
+      
+      // Armazena os dados do usuário (incluindo a participação)
+      localStorage.setItem('userData', JSON.stringify({ name, serie, classe, participacao }));
+      window.location.href = "test.html";
+    });
+  </script>
+</body>
+</html>
